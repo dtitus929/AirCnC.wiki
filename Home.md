@@ -1,4 +1,4 @@
-### An AirBnB Clone Project
+### AirBnB Clone Project
 
 **Features:**
 * Sign up to generate new users.
