@@ -14,6 +14,6 @@
 * Back-end:
   * Express
   * Sequelize
-* Data:
+* Database:
   * SQLite (Development)
   * PostgreSQL (Production)
